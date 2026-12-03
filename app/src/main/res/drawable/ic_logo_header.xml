@@ -1,0 +1,77 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.95"
+        android:scaleY="0.95"
+        android:translateX="2.5"
+        android:translateY="2.5">
+
+        <!-- Cuerpo del calendario (Blanco brillante para resaltar en el fondo morado) -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M 7,76 L 7,28 Q 7,22 13,22 L 58,22 Q 64,22 64,28 L 64,29" />
+
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M 64,58 L 64,87 Q 64,93 58,93 L 13,93 Q 7,93 7,87 L 7,85" />
+
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:pathData="M 7,38 L 54,38" />
+
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:pathData="M 19,14 L 19,28 M 51,14 L 51,28" />
+
+        <!-- Arco del Sol (Blanco) -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="4"
+            android:strokeLineCap="round"
+            android:pathData="M 64,20 A 11,11 0 1,1 83,31" />
+
+        <!-- Rayos del Sol (Blanco) -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="3.5"
+            android:strokeLineCap="round"
+            android:pathData="M 62,13 L 59,10 M 74,10 L 74,5 M 85,14 L 88,11 M 89,24 L 94,24 M 86,34 L 89,37" />
+
+        <!-- Flecha de crecimiento financiera (Verde vibrante) -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#28A745"
+            android:strokeWidth="6"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M 8,85 L 33,61 Q 36,58 39,61 L 44,66 Q 47,69 50,66 L 68,48 L 76,55 L 81,28 L 54,33 L 61,40 L 47,54 L 40,47 Q 37,44 34,47 L 8,85 Z" />
+
+        <!-- Símbolo de dólar ($) -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#28A745"
+            android:strokeWidth="3.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M 57,74 C 57,71.5 51,71.5 51,74.5 C 51,77.5 57,77.5 57,80.5 C 57,83.5 51,83.5 51,81 M 54,69.5 L 54,85.5" />
+    </group>
+</vector>

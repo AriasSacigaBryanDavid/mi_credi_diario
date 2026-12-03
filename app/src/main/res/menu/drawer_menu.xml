@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_inicio"
+            android:icon="@drawable/ic_home"
+            android:title="Inicio" />
+        <item
+            android:id="@+id/nav_clientes"
+            android:icon="@drawable/ic_people"
+            android:title="Clientes" />
+        <item
+            android:id="@+id/nav_cobranza"
+            android:icon="@drawable/ic_attach_money"
+            android:title="Cobranza" />
+        <item
+            android:id="@+id/nav_resultado"
+            android:icon="@drawable/ic_bar_chart"
+            android:title="Resultado" />
+    </group>
+
+    <!-- Separador para el botón de cerrar sesión -->
+    <item android:title="Opciones">
+        <menu>
+            <item
+                android:id="@+id/nav_cerrar_sesion"
+                android:icon="@android:drawable/ic_lock_power_off"
+                android:title="Cerrar Sesión" />
+        </menu>
+    </item>
+</menu>
